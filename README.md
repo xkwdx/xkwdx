@@ -1,9 +1,10 @@
-# @riff7/(`xkwdx`)
+# @riff7 / (`xkwdx`)
 
 Front-end developer documenting a post-high-school learning log through restrained UI studies, dark/light bento layouts, and component architecture.
 
 - **Portfolio:** [xkwdx.github.io/personal-site](https://xkwdx.github.io/personal-site/)
 - **GitHub:** [github.com/xkwdx](https://github.com/xkwdx)
+- **Feedback:** [Leave feedback or ideas](https://github.com/xkwdx/feedback)
 - **Workspace:** VS Code · Claude · Git & GitHub Actions
 
 ## Stack
