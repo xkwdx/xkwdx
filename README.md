@@ -1,4 +1,4 @@
-# @riff7 (`xkwdx`)
+# @riff7/(`xkwdx`)
 
 Front-end developer documenting a post-high-school learning log through restrained UI studies, dark/light bento layouts, and component architecture.
 
